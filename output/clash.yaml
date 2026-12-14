@@ -3,258 +3,286 @@ log-level: info
 mixed-port: 7890
 mode: rule
 proxies:
+- name: VLESS-1
+  network: tcp
+  port: 35193
+  server: hk3n.wxgqlfx.vip
+  tls: true
+  type: vless
+  uuid: 35cbae61-ee10-4cb9-abb8-4950b35e9851
+- name: VLESS-2
+  network: tcp
+  port: 443
+  server: 23.175.24.62
+  tls: true
+  type: vless
+  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
 - name: VLESS-3
   network: tcp
   port: 443
-  server: 152.234.239.150
+  server: 196.240.6.122
   tls: true
   type: vless
-  uuid: 37f72dc8-0cac-4cab-a820-9c911d0011f7
+  uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
+- name: VLESS-4
+  network: tcp
+  port: 14430
+  server: 13.140.56.100
+  tls: true
+  type: vless
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
 - name: VLESS-5
   network: tcp
   port: 443
-  server: 196.240.4.22
+  server: 185.95.231.156
   tls: true
   type: vless
-  uuid: 4c922a45-0f84-449e-8bc9-99d9e2b7cf06
+  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
 - name: VLESS-7
   network: tcp
-  port: 8444
-  server: 31.77.144.255
-  tls: true
-  type: vless
-  uuid: 95580a09-cce7-4b62-af74-a514083ba9e4
-- name: VLESS-9
-  network: tcp
   port: 443
-  server: 179.254.94.184
+  server: 163.128.98.104
   tls: true
   type: vless
-  uuid: 2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60
+  uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
 - name: VLESS-12
   network: tcp
-  port: 2087
-  server: 176.122.158.11
+  port: 443
+  server: 66.90.116.135
   tls: true
   type: vless
-  uuid: 154c54e0-028d-4c8a-9512-7ad1588cce2a
+  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
+- name: VLESS-13
+  network: tcp
+  port: 11443
+  server: 144.31.172.220
+  tls: true
+  type: vless
+  uuid: dd552aba-f85d-4605-b628-fcc226afe179
 - name: VLESS-14
-  network: tcp
-  port: 9543
-  server: vde.b.qaz.it.com
-  tls: true
-  type: vless
-  uuid: a47bfd8d-1bcd-4724-ac9e-caf6b04eb8e1
-- name: VLESS-16
-  network: tcp
-  port: 443
-  server: 158.101.151.157
-  tls: true
-  type: vless
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-- name: VLESS-18
-  network: tcp
-  port: 80
-  server: 3h-unitedstates1.09vpn.com
-  tls: true
-  type: vless
-  uuid: 18cf8db1-9f86-43f7-baa0-382efb7f2dfa
-- name: VLESS-19
-  network: tcp
-  port: 443
-  server: 18.144.176.31
-  tls: true
-  type: vless
-  uuid: 8251213a-d8d8-4386-990e-eb278943292d
-- name: VLESS-21
-  network: tcp
-  port: 443
-  server: 47.253.226.114
-  tls: true
-  type: vless
-  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
-- name: VLESS-22
-  network: tcp
-  port: 52014
-  server: 38.128.66.32
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: VLESS-23
-  network: tcp
-  port: 443
-  server: 66.90.116.78
-  tls: true
-  type: vless
-  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
-- name: VLESS-28
-  network: tcp
-  port: 8009
-  server: static.237.152.62.46.clients.your-server.de
-  tls: true
-  type: vless
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-- name: VLESS-30
-  network: tcp
-  port: 443
-  server: leviko-us9606.shopingggg.ir
-  tls: true
-  type: vless
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-- name: VLESS-32
-  network: tcp
-  port: 443
-  server: london1.herfeishoo20.com
-  tls: true
-  type: vless
-  uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
-- name: VLESS-37
-  network: tcp
-  port: 49345
-  server: 86.54.42.183
-  tls: true
-  type: vless
-  uuid: 553479fc-6eef-463c-af8d-fb988324c4b7
-- name: VLESS-39
-  network: tcp
-  port: 443
-  server: 153.56.231.249
-  tls: true
-  type: vless
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-- name: VLESS-42
   network: tcp
   port: 443
   server: 153.56.231.190
   tls: true
   type: vless
   uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
-- name: VLESS-44
-  network: tcp
-  port: 20086
-  server: 38.207.178.28
-  tls: true
-  type: vless
-  uuid: 11a2709f-a1aa-4b97-9212-4d5cb0c83e53
-- name: VLESS-45
-  network: tcp
-  port: 2083
-  server: tajomk.co.uk
-  tls: true
-  type: vless
-  uuid: b56a7590-d6fc-461f-8bbf-bbaa02e33747
-- name: VLESS-48
+- name: VLESS-18
   network: tcp
   port: 443
-  server: 82.39.171.12
+  server: 144.31.171.12
   tls: true
   type: vless
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-- name: VLESS-49
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+- name: VLESS-20
+  network: tcp
+  port: 57589
+  server: dankje-up.mycarservhpdd10.ir
+  tls: true
+  type: vless
+  uuid: e82fb509-5254-438d-a724-cbc2c8e79adc
+- name: VLESS-22
   network: tcp
   port: 443
-  server: 38.76.150.25
+  server: n2.20260926-0x.ccwu.cc
   tls: true
   type: vless
-  uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
+- name: VLESS-24
+  network: tcp
+  port: 443
+  server: xray2-direct-mci1-fs-ce.freesocks.work
+  tls: true
+  type: vless
+  uuid: 56552708-b1f8-47d1-a40b-d9064da2545d
+- name: VLESS-26
+  network: tcp
+  port: 32631
+  server: 185.156.72.173
+  tls: true
+  type: vless
+  uuid: 2b565599-2c23-4e91-9038-89e8d0b5a06f
+- name: VLESS-27
+  network: tcp
+  port: 443
+  server: 196.196.148.234
+  tls: true
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+- name: VLESS-39
+  network: tcp
+  port: 49449
+  server: dankje-up.mycarservhpdd10.ir
+  tls: true
+  type: vless
+  uuid: e82fb509-5254-438d-a724-cbc2c8e79adc
+- name: VLESS-41
+  network: tcp
+  port: 443
+  server: 195.206.235.114
+  tls: true
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+- name: VLESS-42
+  network: tcp
+  port: 443
+  server: 45.145.56.45
+  tls: true
+  type: vless
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+- name: VLESS-43
+  network: tcp
+  port: 443
+  server: 195.123.226.21
+  tls: true
+  type: vless
+  uuid: 6589c320-db68-43cd-a273-b46299bab355
+- name: VLESS-50
+  network: tcp
+  port: 24449
+  server: 217.60.27.246
+  tls: true
+  type: vless
+  uuid: 9acefc01-f649-42f8-a09e-9d62414f140b
 - name: VLESS-51
   network: tcp
   port: 443
-  server: media.leadsyn.space
+  server: 80.79.122.164
   tls: true
   type: vless
-  uuid: 7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff
-- name: VLESS-58
+  uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+- name: VLESS-57
   network: tcp
-  port: 443
-  server: 3e043ex.de40.hopnode.icu
+  port: 57589
+  server: hello-up.myservicehptt11.ir
   tls: true
   type: vless
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-- name: VLESS-68
-  network: tcp
-  port: 443
-  server: london1.herfeishoo20.com
-  tls: true
-  type: vless
-  uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
-- name: VLESS-69
-  network: tcp
-  port: 25570
-  server: 200.165.226.254
-  tls: true
-  type: vless
-  uuid: 8f017030-79f8-4b7c-9762-02bc0aad07df
-- name: VLESS-72
+  uuid: e82fb509-5254-438d-a724-cbc2c8e79adc
+- name: VLESS-59
   network: tcp
   port: 8443
-  server: 196.198.111.198
+  server: 196.198.111.250
   tls: true
   type: vless
   uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
-- name: VLESS-75
+- name: VLESS-68
   network: tcp
-  port: 14430
-  server: 95.174.68.188
+  port: 443
+  server: 153.56.231.178
   tls: true
   type: vless
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-- name: VLESS-76
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+- name: VLESS-70
   network: tcp
-  port: 25360
-  server: bd09cbr.nl10.hopnode.icu
+  port: 443
+  server: 104.17.145.145
   tls: true
   type: vless
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-- name: VLESS-79
+  uuid: 49788819-8727-41dc-8b9d-221e45e8ef3c
+- name: VLESS-73
+  network: tcp
+  port: 48115
+  server: 138.124.86.230
+  tls: true
+  type: vless
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+- name: VLESS-74
+  network: tcp
+  port: 8010
+  server: 143.246.202.102
+  tls: true
+  type: vless
+  uuid: 43875cea-4940-4e9c-8362-b3858171968f
+- name: VLESS-77
+  network: tcp
+  port: 80
+  server: 13.227.65.121
+  tls: true
+  type: vless
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+- name: VLESS-78
+  network: tcp
+  port: 2083
+  server: 104.17.145.145
+  tls: true
+  type: vless
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+- name: VLESS-80
+  network: tcp
+  port: 9053
+  server: xn-free.onlinernet.ir
+  tls: true
+  type: vless
+  uuid: 16079c57-b94d-4e4a-b974-538acdb8f23a
+- name: VLESS-81
+  network: tcp
+  port: 57589
+  server: dankje-up.mycarservhpdd10.ir
+  tls: true
+  type: vless
+  uuid: e82fb509-5254-438d-a724-cbc2c8e79adc
+- name: VLESS-82
+  network: tcp
+  port: 443
+  server: ridge79.nookandladle.xyz
+  tls: true
+  type: vless
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+- name: VLESS-84
+  network: tcp
+  port: 443
+  server: ogbudcl.physics.rest
+  tls: true
+  type: vless
+  uuid: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+- name: VLESS-86
+  network: tcp
+  port: 443
+  server: 153.56.229.45
+  tls: true
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+- name: VLESS-87
+  network: tcp
+  port: 2053
+  server: ci.cloudof1.ir
+  tls: true
+  type: vless
+  uuid: 6a1706a3-8e0d-40cc-ace9-377428207b71
+- name: VLESS-90
   network: tcp
   port: 4443
   server: 48.102.143.203
   tls: true
   type: vless
   uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
-- name: VLESS-80
+- name: VLESS-91
   network: tcp
   port: 443
-  server: 188.114.98.0
+  server: 207.244.243.12
   tls: true
   type: vless
-  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
-- name: VLESS-84
-  network: tcp
-  port: 35443
-  server: 201.58.139.60
-  tls: true
-  type: vless
-  uuid: fb079b64-bdad-4c31-804c-201f623c7d75
-- name: VLESS-87
+  uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
+- name: VLESS-93
   network: tcp
   port: 443
-  server: 164.5.225.144
+  server: 222.167.237.177
   tls: true
   type: vless
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-- name: VLESS-92
+  uuid: f4a16e97-d212-4693-aca6-156e7ae21d28
+- name: VLESS-94
   network: tcp
   port: 443
-  server: 91.107.246.183
+  server: 104.164.82.74
   tls: true
   type: vless
-  uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
-- name: VLESS-96
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+- name: VLESS-97
   network: tcp
-  port: 443
-  server: london1.herfeishoo20.com
+  port: 8443
+  server: 83.243.86.215
   tls: true
   type: vless
-  uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
-- name: VLESS-99
-  network: tcp
-  port: 52014
-  server: leviko-us6964.shopingggg.ir
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
 proxy-groups:
 - name: PROXY
   proxies:
