@@ -65,8 +65,8 @@
     {
       "type": "vless",
       "tag": "proxy-2",
-      "server": "unknown",
-      "server_port": 0,
+      "server": "158.173.199.18",
+      "server_port": 19999,
       "uuid": "",
       "network": "tcp",
       "tls": {
@@ -87,8 +87,8 @@
     {
       "type": "vless",
       "tag": "proxy-4",
-      "server": "87.121.33.206",
-      "server_port": 443,
+      "server": "216.152.155.240",
+      "server_port": 19999,
       "uuid": "",
       "network": "tcp",
       "tls": {
@@ -120,6 +120,17 @@
     {
       "type": "vless",
       "tag": "proxy-7",
+      "server": "95.155.131.142",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "network": "tcp",
+      "tls": {
+        "enabled": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "proxy-8",
       "server": "unknown",
       "server_port": 0,
       "uuid": "",
@@ -130,21 +141,10 @@
     },
     {
       "type": "vless",
-      "tag": "proxy-8",
-      "server": "76.9.109.27",
-      "server_port": 19999,
-      "uuid": "",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
-      }
-    },
-    {
-      "type": "vless",
       "tag": "proxy-9",
-      "server": "tr.subscriptionservice.ir",
-      "server_port": 8443,
-      "uuid": "525d0004-f81a-49bb-bfab-4fe8e1a8b1ae",
+      "server": "212.135.103.185",
+      "server_port": 2083,
+      "uuid": "13547a7b-9bb1-4a0a-ac3e-5b47b4c796c5",
       "network": "tcp",
       "tls": {
         "enabled": true
@@ -153,8 +153,8 @@
     {
       "type": "vless",
       "tag": "proxy-10",
-      "server": "8.209.249.190",
-      "server_port": 5555,
+      "server": "unknown",
+      "server_port": 0,
       "uuid": "",
       "network": "tcp",
       "tls": {
@@ -175,7 +175,7 @@
     {
       "type": "vless",
       "tag": "proxy-12",
-      "server": "109.104.152.88",
+      "server": "40.27.216.18",
       "server_port": 19999,
       "uuid": "",
       "network": "tcp",
@@ -186,9 +186,9 @@
     {
       "type": "vless",
       "tag": "proxy-13",
-      "server": "72.57.78.170",
-      "server_port": 443,
-      "uuid": "30371d35-af2a-4ed4-a7c7-d45a03a37a4d",
+      "server": "unknown",
+      "server_port": 0,
+      "uuid": "",
       "network": "tcp",
       "tls": {
         "enabled": true
@@ -208,7 +208,7 @@
     {
       "type": "vless",
       "tag": "proxy-15",
-      "server": "169.197.141.139",
+      "server": "69.33.238.9",
       "server_port": 19999,
       "uuid": "",
       "network": "tcp",
@@ -219,8 +219,8 @@
     {
       "type": "vless",
       "tag": "proxy-16",
-      "server": "47.91.16.50",
-      "server_port": 5555,
+      "server": "unknown",
+      "server_port": 0,
       "uuid": "",
       "network": "tcp",
       "tls": {
@@ -230,8 +230,8 @@
     {
       "type": "vless",
       "tag": "proxy-17",
-      "server": "unknown",
-      "server_port": 0,
+      "server": "38.91.101.4",
+      "server_port": 19999,
       "uuid": "",
       "network": "tcp",
       "tls": {
@@ -252,8 +252,8 @@
     {
       "type": "vless",
       "tag": "proxy-19",
-      "server": "38.64.138.110",
-      "server_port": 19999,
+      "server": "unknown",
+      "server_port": 0,
       "uuid": "",
       "network": "tcp",
       "tls": {
@@ -263,7 +263,7 @@
     {
       "type": "vless",
       "tag": "proxy-20",
-      "server": "84.20.4.84",
+      "server": "82.152.192.154",
       "server_port": 19999,
       "uuid": "",
       "network": "tcp",
