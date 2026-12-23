@@ -6,143 +6,150 @@ proxies:
 - name: VLESS-1
   network: tcp
   port: 52014
-  server: 45.43.206.169
+  server: leviko-fr6066.shopingggg.ir
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: VLESS-8
+- name: VLESS-7
   network: tcp
   port: 52014
-  server: 151.242.31.7
+  server: 40.27.216.61
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: VLESS-11
+  network: tcp
+  port: 52014
+  server: 151.245.149.7
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: VLESS-13
+  network: tcp
+  port: 52014
+  server: 40.27.216.34
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - name: VLESS-15
   network: tcp
-  port: 8443
-  server: 172.67.172.194
+  port: 443
+  server: 185.21.9.36
   tls: true
   type: vless
-  uuid: cca722eb-3b14-40b3-992c-c83417640b6b
-- name: VLESS-17
+  uuid: 82c06003-87ae-505a-a220-6143b7c69511
+- name: VLESS-19
   network: tcp
   port: 52014
-  server: 173.232.201.61
+  server: 82.152.192.78
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: VLESS-20
+- name: VLESS-23
   network: tcp
-  port: 443
-  server: 72.57.78.170
+  port: 2087
+  server: leviko-de0720.shopingggg.ir
   tls: true
   type: vless
-  uuid: 30371d35-af2a-4ed4-a7c7-d45a03a37a4d
+  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
 - name: VLESS-25
   network: tcp
-  port: 52014
-  server: 176.126.194.43
+  port: 443
+  server: 43.163.112.174
   tls: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: VLESS-29
+  uuid: 0dedd47d-47b9-4ed1-9c9f-cbeecad57a68
+- name: VLESS-27
   network: tcp
   port: 52014
-  server: 158.173.198.7
+  server: 45.43.192.52
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: VLESS-32
+- name: VLESS-38
   network: tcp
   port: 52014
-  server: 45.43.206.61
+  server: 178.92.58.25
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: VLESS-35
+- name: VLESS-41
   network: tcp
   port: 52014
-  server: 178.93.212.205
+  server: 93.177.115.7
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: VLESS-37
+- name: VLESS-45
+  network: tcp
+  port: 52014
+  server: 149.7.16.32
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: VLESS-48
+  network: tcp
+  port: 52014
+  server: 178.94.237.7
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: VLESS-50
+  network: tcp
+  port: 52014
+  server: 149.40.57.135
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: VLESS-62
   network: tcp
   port: 443
-  server: 66.90.116.78
+  server: 163.128.98.104
   tls: true
   type: vless
-  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
-- name: VLESS-39
+  uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
+- name: VLESS-63
   network: tcp
   port: 52014
-  server: 178.83.209.34
+  server: 82.40.51.7
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: VLESS-43
-  network: tcp
-  port: 443
-  server: 13.141.36.10
-  tls: true
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-- name: VLESS-55
-  network: tcp
-  port: 443
-  server: 72.57.78.170
-  tls: true
-  type: vless
-  uuid: 30371d35-af2a-4ed4-a7c7-d45a03a37a4d
-- name: VLESS-59
-  network: tcp
-  port: 52014
-  server: 178.83.114.43
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: VLESS-80
-  network: tcp
-  port: 25323
-  server: cdn-usa.peregrine-sub.net
-  tls: true
-  type: vless
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
 - name: VLESS-81
   network: tcp
   port: 52014
-  server: 95.155.131.34
+  server: 173.232.182.115
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: VLESS-83
-  network: tcp
-  port: 443
-  server: 179.254.115.111
-  tls: true
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-- name: VLESS-86
-  network: tcp
-  port: 443
-  server: 13.141.37.243
-  tls: true
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-- name: VLESS-93
-  network: tcp
-  port: 443
-  server: leviko-ru8202.shopingggg.ir
-  tls: true
-  type: vless
-  uuid: 75c597e2-f34e-41b0-acf9-5b6bc05f7ec7
-- name: VLESS-94
+- name: VLESS-89
   network: tcp
   port: 52014
-  server: 95.155.131.160
+  server: 178.92.58.52
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: VLESS-93
+  network: tcp
+  port: 52014
+  server: 95.155.131.151
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: VLESS-96
+  network: tcp
+  port: 52014
+  server: 64.204.147.97
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: VLESS-98
+  network: tcp
+  port: 443
+  server: 48.102.167.68
+  tls: true
+  type: vless
+  uuid: 9f6cb107-93db-4b1a-baf8-8b557d9f0921
 proxy-groups:
 - name: PROXY
   proxies:
