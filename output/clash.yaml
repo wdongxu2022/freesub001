@@ -3,94 +3,171 @@ log-level: info
 mixed-port: 7890
 mode: rule
 proxies:
-- name: VLESS-5
+- name: VLESS-6
   network: tcp
-  port: 443
-  server: 188.190.23.120
+  port: 52014
+  server: 87.229.35.16
   tls: true
   type: vless
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-- name: VLESS-22
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: VLESS-8
   network: tcp
   port: 443
-  server: 46.8.220.11
+  server: 162.35.101.177
   tls: true
   type: vless
-  uuid: ca416814-a49f-4994-8558-b0475df6b217
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- name: VLESS-13
+  network: tcp
+  port: 443
+  server: aws52-f20e.ir-learn.com
+  tls: true
+  type: vless
+  uuid: 2818bf9f-edde-4fe2-aeb0-dd76ab33abb5
+- name: VLESS-17
+  network: tcp
+  port: 4443
+  server: 57.129.131.200
+  tls: true
+  type: vless
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
 - name: VLESS-23
   network: tcp
   port: 443
-  server: fin1.nfnpx.online
+  server: 203.227.191.97
   tls: true
   type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- name: VLESS-28
+  uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
+- name: VLESS-24
+  network: tcp
+  port: 52014
+  server: 173.232.182.16
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: VLESS-25
+  network: tcp
+  port: 52014
+  server: leviko-be5155.shopingggg.ir
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: VLESS-27
   network: tcp
   port: 443
-  server: 77.83.247.149
+  server: 163.245.42.56
   tls: true
   type: vless
-  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
-- name: VLESS-32
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+- name: VLESS-29
+  network: tcp
+  port: 52014
+  server: 82.152.192.78
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: VLESS-34
+  network: tcp
+  port: 52014
+  server: 45.86.48.16
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: VLESS-43
+  network: tcp
+  port: 52014
+  server: 89.40.166.16
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: VLESS-47
+  network: tcp
+  port: 52014
+  server: 68.67.199.61
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: VLESS-50
+  network: tcp
+  port: 52014
+  server: 64.204.147.142
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: VLESS-55
+  network: tcp
+  port: 52014
+  server: 82.152.192.200
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: VLESS-58
+  network: tcp
+  port: 52014
+  server: 45.43.206.25
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: VLESS-61
   network: tcp
   port: 443
-  server: workable-monster-18048-2053.box.upstash.dev
+  server: 163.128.98.104
   tls: true
   type: vless
-  uuid: 538b9977-6669-42f9-b6c9-7457ecd017df
-- name: VLESS-38
+  uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
+- name: VLESS-62
   network: tcp
   port: 52014
-  server: 82.110.49.16
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: VLESS-39
-  network: tcp
-  port: 52014
-  server: 50.3.39.52
+  server: 87.86.208.16
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: VLESS-48
+- name: VLESS-65
+  network: tcp
+  port: 443
+  server: sync.2ml.bid
+  tls: true
+  type: vless
+  uuid: 8344360f-0349-4784-a19f-33fd92e89389
+- name: VLESS-66
   network: tcp
   port: 52014
-  server: 176.116.35.16
+  server: 185.230.230.16
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: VLESS-49
+- name: VLESS-68
   network: tcp
   port: 52014
-  server: 193.151.163.7
+  server: 64.204.147.187
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: VLESS-73
+  network: tcp
+  port: 52014
+  server: 68.67.199.169
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - name: VLESS-75
   network: tcp
-  port: 52014
-  server: 158.247.233.85
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: VLESS-78
-  network: tcp
-  port: 52014
-  server: 95.215.201.7
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: VLESS-82
-  network: tcp
   port: 443
-  server: 38.145.220.193
+  server: 15.156.106.238
   tls: true
   type: vless
-  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
-- name: VLESS-91
+  uuid: ae83a528-5150-4079-9b9e-18535d734563
+- name: VLESS-96
   network: tcp
   port: 52014
-  server: 172.252.128.43
+  server: 95.155.131.16
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: VLESS-100
+  network: tcp
+  port: 52014
+  server: 45.43.206.106
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
